@@ -1,6 +1,6 @@
 > As of MySQL 5.6.5, you can use the DATETIME type with a dynamic default value:
 > 
-> ```MySQL
+> ```SQL
 > CREATE TABLE foo (
 >     creation_time      DATETIME DEFAULT   CURRENT_TIMESTAMP,
 >     modification_time  DATETIME ON UPDATE CURRENT_TIMESTAMP
@@ -8,7 +8,7 @@
 > ```
 > Or even combine both rules:
 > 
-> ```MySQL
+> ```SQL
 > modification_time DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
 > ```
 > 
