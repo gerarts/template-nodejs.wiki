@@ -18,3 +18,9 @@
 
 From:
 https://stackoverflow.com/questions/5818423/set-now-as-default-value-for-datetime-datatype
+
+```SQL
+ALTER TABLE `rb_pc_commit`
+	CHANGE `col_created` `col_created` DATETIME  NOT NULL  DEFAULT CURRENT_TIMESTAMP,
+	CHANGE `col_modified` `col_modified` DATETIME  NOT NULL  DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP;
+```
